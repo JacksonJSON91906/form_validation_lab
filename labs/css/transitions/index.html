@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Transitions</title>
+
+    <style>
+      #target {
+        background-color: lightgray;
+        width: 100px;
+        height: 200px;
+        padding: 10px;
+
+        transition: all 3s ease;
+      }
+
+      #target:hover {
+        width: 200px;
+        height: 100px;
+        color: white;
+        border-radius: 10px;
+        background-color: purple;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Transitions</h1>
+      <div id="target">The target</div>
+    </div>
+  </body>
+</html>
