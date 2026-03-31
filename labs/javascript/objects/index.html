@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>JS Objects Lab</title>
+  </head>
+
+  <body>
+    Nothing to see here
+
+    <script>
+      console.log("But there is something to see here...");
+
+      const numbers = [1, -2, 3, -4, 5];
+
+      function analyzeNumbers(nums) {
+        let positiveCount = 0;
+        let negativeSum = 0;
+
+        for (let i = 0; i < nums.length; i++) {
+          if (nums[i] > 0) {
+            positiveCount++;
+          } else if (nums[i] < 0) {
+            negativeSum += nums[i];
+          }
+        }
+
+        return {
+          positiveCount: positiveCount,
+          negativeSum: negativeSum
+        };
+      }
+
+      const result = analyzeNumbers(numbers);
+
+      console.log(`Positive count: ${result.positiveCount}`);
+      console.log(`Negative sum: ${result.negativeSum}`);
+    </script>
+  </body>
+</html>
