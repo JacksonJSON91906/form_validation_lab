@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Adding Elements</title>
+
+    <style>
+      div.container {
+        text-align: center;
+      }
+
+      div.item {
+        height: 50px;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 15px;
+        padding-top: 30px;
+        margin: 10px;
+      }
+
+      #add-element-btn {
+        margin-top: 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div id="elements">
+        <div class="item">An element</div>
+      </div>
+      <button id="add-element-btn">Add element</button>
+    </div>
+
+    <script type="text/javascript">
+      const button = document.getElementById("add-element-btn");
+
+      button.addEventListener("click", function() {
+        const newDiv = document.createElement("div");
+        newDiv.classList.add("item");
+        newDiv.textContent = "Another element";
+
+        document.getElementById("elements").appendChild(newDiv);
+      });
+    </script>
+  </body>
+</html>
