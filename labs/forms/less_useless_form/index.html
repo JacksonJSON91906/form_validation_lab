@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Less Useless Form</title>
+  </head>
+
+  <body>
+    <h2>Less Useless Form</h2>
+
+    <form id="my-form">
+      <input id="email" placeholder="Email" />
+      <input id="first-name" placeholder="First Name" />
+      <input id="last-name" placeholder="Last Name" />
+      <input id="password" type="password" placeholder="Password" />
+      <input id="age" type="number" placeholder="Age" />
+      <input id="user-type" placeholder="User Type" />
+      <input id="favorite-color" placeholder="Favorite Color" />
+
+      <label>
+        Subscribe
+        <input id="subscribe" type="checkbox" />
+      </label>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <script>
+      const form = document.getElementById("my-form");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const formData = {
+          emailAddress: document.getElementById("email").value,
+          firstName: document.getElementById("first-name").value,
+          lastName: document.getElementById("last-name").value,
+          password: document.getElementById("password").value,
+          age: document.getElementById("age").value,
+          userType: document.getElementById("user-type").value,
+          favoriteColor: document.getElementById("favorite-color").value,
+          subscribeToUpdates: document.getElementById("subscribe").checked
+        };
+
+        console.log("Form data", formData);
+      });
+    </script>
+  </body>
+</html>
