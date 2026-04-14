@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Form Validation</title>
+
+    <style>
+      div.container {
+        padding: 1rem 2rem;
+      }
+
+      #my-form label {
+        display: block;
+      }
+
+      #my-form input {
+        display: block;
+        width: 15rem;
+        font-size: 0.8rem;
+        padding: 0.5rem;
+        margin-top: 0.2rem;
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <form id="my-form">
+        <h2>Form Validation</h2>
+
+        <label>
+          Username
+          <input id="user-name" type="text" />
+        </label>
+
+        <label>
+          Age
+          <input id="age" type="number" />
+        </label>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <script>
+      const form = document.getElementById("my-form");
+      const username = document.getElementById("user-name");
+      const age = document.getElementById("age");
+
+      form.addEventListener("submit", function (event) {
+        let valid = true;
+
+        username.setCustomValidity("");
+        age.setCustomValidity("");
+
+        if (!username.value) {
+          username.setCustomValidity("Username is required");
+          valid = false;
+        } else if (username.value.length < 5) {
+          username.setCustomValidity("Username must be at least 5 characters");
+          valid = false;
+        } else if (username.value.length > 12) {
+          username.setCustomValidity("Username cannot be larger than 12 characters");
+          valid = false;
+        }
+
+        if (!age.value) {
+          age.setCustomValidity("Age is required");
+          valid = false;
+        } else if (Number(age.value) < 18) {
+          age.setCustomValidity("Sorry. You must be at least 18");
+          valid = false;
+        }
+
+        if (!valid) {
+          event.preventDefault();
+          form.reportValidity();
+        }
+      });
+    </script>
+  </body>
+</html>
