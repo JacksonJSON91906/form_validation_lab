@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Form Validation</title>
+
+    <style>
+      div.container {
+        padding: 1rem 2rem;
+      }
+
+      #my-form label {
+        display: block;
+      }
+
+      #my-form input {
+        display: block;
+        width: 15rem;
+        font-size: 0.8rem;
+        padding: 0.5rem;
+        margin-top: 0.2rem;
+        margin-bottom: 0.2rem;
+      }
+
+      .error {
+        color: red;
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <form id="my-form" novalidate>
+        <h2>Form Validation</h2>
+
+        <label>
+          Username
+          <input id="user-name" type="text" />
+        </label>
+        <div id="username-error" class="error"></div>
+
+        <label>
+          Age
+          <input id="age" type="number" />
+        </label>
+        <div id="age-error" class="error"></div>
+
+        <button>Submit</button>
+      </form>
+    </div>
+
+    <script>
+      const form = document.getElementById("my-form");
+      const username = document.getElementById("user-name");
+      const age = document.getElementById("age");
+
+      const usernameError = document.getElementById("username-error");
+      const ageError = document.getElementById("age-error");
+
+      form.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        let isValid = true;
+
+        usernameError.textContent = "";
+        ageError.textContent = "";
+
+        if (username.value.trim() === "") {
+          username.setCustomValidity("Username is required");
+          usernameError.textContent = "Username is required";
+          isValid = false;
+        } else if (username.value.length < 5) {
+          username.setCustomValidity("Username must be at least 5 characters");
+          usernameError.textContent = "Username must be at least 5 characters";
+          isValid = false;
+        } else if (username.value.length > 12) {
+          username.setCustomValidity("Username cannot be larger than 12 characters");
+          usernameError.textContent = "Username cannot be larger than 12 characters";
+          isValid = false;
+        } else {
+          username.setCustomValidity("");
+        }
+
+        if (age.value === "") {
+          age.setCustomValidity("Age is required");
+          ageError.textContent = "Age is required";
+          isValid = false;
+        } else if (Number(age.value) < 18) {
+          age.setCustomValidity("Sorry. You must be at least 18");
+          ageError.textContent = "Sorry. You must be at least 18";
+          isValid = false;
+        } else {
+          age.setCustomValidity("");
+        }
+
+        if (isValid) {
+          alert("Form submitted successfully!");
+          form.reset();
+        }
+      });
+    </script>
+  </body>
+</html>
