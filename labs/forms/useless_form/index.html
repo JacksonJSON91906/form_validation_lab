@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Useless Form Lab</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+      }
+
+      .container {
+        width: 400px;
+        margin: 40px auto;
+        padding: 20px;
+        background: white;
+        border-radius: 8px;
+      }
+
+      label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+      }
+
+      input, select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        margin-bottom: 10px;
+      }
+
+      .radio-group {
+        margin-bottom: 10px;
+      }
+
+      button {
+        margin-top: 10px;
+        padding: 10px;
+        width: 100%;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <form>
+        <h2>Useless Form</h2>
+
+        <label>Email address</label>
+        <input type="email" />
+
+        <label>First name</label>
+        <input type="text" />
+
+        <label>Last name</label>
+        <input type="text" />
+
+        <label>Password</label>
+        <input type="password" />
+
+        <label>Age</label>
+        <input type="number" />
+
+        <label>User type</label>
+        <select>
+          <option>Cool User</option>
+          <option>Uncool User</option>
+          <option>Awesome User</option>
+        </select>
+
+        <label>Favorite color</label>
+        <div class="radio-group">
+          <label><input type="radio" name="color" /> Blue</label>
+          <label><input type="radio" name="color" /> Green</label>
+          <label><input type="radio" name="color" /> Red</label>
+        </div>
+
+        <label>
+          <input type="checkbox" />
+          Subscribe to updates
+        </label>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
