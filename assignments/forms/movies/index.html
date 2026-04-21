@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Favorite Movies</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>My Favorite Movies</h1>
+
+  <table id="movieTable">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Genre</th>
+        <th>Year</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Movies go here -->
+    </tbody>
+  </table>
+
+  <h2>Add a Movie</h2>
+
+  <form id="movieForm" novalidate>
+    <div>
+      <label>Title:</label>
+      <input type="text" id="title">
+      <small class="error" id="titleError"></small>
+    </div>
+
+    <div>
+      <label>Genre:</label>
+      <select id="genre">
+        <option value="">Select Genre</option>
+        <option>Action</option>
+        <option>Comedy</option>
+        <option>Drama</option>
+        <option>Horror</option>
+        <option>Romance</option>
+        <option>Science Fiction</option>
+        <option>Suspense</option>
+        <option>Thriller</option>
+      </select>
+      <small class="error" id="genreError"></small>
+    </div>
+
+    <div>
+      <label>Year:</label>
+      <input type="number" id="year">
+      <small class="error" id="yearError"></small>
+    </div>
+
+    <button type="submit">Add Movie</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
