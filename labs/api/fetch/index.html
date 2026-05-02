@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doggo 2</title>
+
+  <style>
+    div.container {
+      padding-left: 10px;
+    }
+
+    #doggo {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div>
+      <h2>Another Doggo</h2>
+      <div id="doggo"></div>
+    </div>
+  </div>
+
+  <script type="text/javascript">
+    document.addEventListener('DOMContentLoaded', function () {
+      getDoggo();
+    });
+
+    const getDoggo = () => {
+      fetch('https://dog.ceo/api/breeds/image/random')
+        .then(response => response.json())
+        .then(data => {
+          const dogDiv = document.getElementById('doggo');
+
+          const img = document.createElement('img');
+          img.src = data.message;
+
+          dogDiv.appendChild(img);
+        })
+        .catch(error => console.log(error));
+    }
+  </script>
+</body>
+
+</html>
