@@ -1,0 +1,738 @@
+{
+  "info": {
+    "_postman_id": "f20f5640-ac25-4689-9600-f279acd42520",
+    "name": "Jackson Trombley - Chuck Norris API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54383951",
+    "_collection_link": "https://go.postman.co/collection/54383951-f20f5640-ac25-4689-9600-f279acd42520?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get_Categories",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/categories",
+          "protocol": "https",
+          "host": [
+            "md-chuck-norris-jokes",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "jokes",
+            "categories"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/categories",
+              "protocol": "https",
+              "host": [
+                "md-chuck-norris-jokes",
+                "herokuapp",
+                "com"
+              ],
+              "path": [
+                "jokes",
+                "categories"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,PUT,POST,DELETE"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Length",
+              "value": "130"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 19:50:00 GMT"
+            },
+            {
+              "key": "Etag",
+              "value": "W/\"82-gjwrZbS5hPf20nXTQtxNsFPkqvM\""
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=inLx%2Bid23UN5qG%2BctKT7zE6l28W83mPSWqWwWuWC7MU%3D\\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\\u0026ts=1777751400\"}],\"max_age\":3600}"
+            },
+            {
+              "key": "Reporting-Endpoints",
+              "value": "heroku-nel=\"https://nel.heroku.com/reports?s=inLx%2Bid23UN5qG%2BctKT7zE6l28W83mPSWqWwWuWC7MU%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1777751400\""
+            },
+            {
+              "key": "Server",
+              "value": "Heroku"
+            },
+            {
+              "key": "Via",
+              "value": "1.1 heroku-router"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    \"amazing\",\n    \"animal\",\n    \"business\",\n    \"celebrity\",\n    \"dev\",\n    \"explicit\",\n    \"fiction\",\n    \"food\",\n    \"games\",\n    \"history\",\n    \"math\",\n    \"movies\",\n    \"science\",\n    \"sports\"\n]"
+        }
+      ]
+    },
+    {
+      "name": "Get random joke",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/random",
+          "protocol": "https",
+          "host": [
+            "md-chuck-norris-jokes",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "jokes",
+            "random"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/random",
+              "protocol": "https",
+              "host": [
+                "md-chuck-norris-jokes",
+                "herokuapp",
+                "com"
+              ],
+              "path": [
+                "jokes",
+                "random"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,PUT,POST,DELETE"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Length",
+              "value": "205"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 19:50:58 GMT"
+            },
+            {
+              "key": "Etag",
+              "value": "W/\"cd-IyEzwcmMSQFVbMx7tpb6QoH3Zas\""
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=UuEcuKfeaLwRsCOGUINVPq%2Fq7odr7wGe8jGT1fI2nFw%3D\\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\\u0026ts=1777751457\"}],\"max_age\":3600}"
+            },
+            {
+              "key": "Reporting-Endpoints",
+              "value": "heroku-nel=\"https://nel.heroku.com/reports?s=UuEcuKfeaLwRsCOGUINVPq%2Fq7odr7wGe8jGT1fI2nFw%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1777751457\""
+            },
+            {
+              "key": "Server",
+              "value": "Heroku"
+            },
+            {
+              "key": "Via",
+              "value": "1.1 heroku-router"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 70,\n    \"value\": \"Chuck Norris won the tour de france, on a stationary bike.\",\n    \"category\": \"sports\",\n    \"author\": \"Michael DeSanty\",\n    \"created_at\": \"2026-04-14T16:11:33.703Z\",\n    \"updated_at\": \"2026-04-14T16:11:33.703Z\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get joke 15",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/15",
+          "protocol": "https",
+          "host": [
+            "md-chuck-norris-jokes",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "jokes",
+            "15"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/15",
+              "protocol": "https",
+              "host": [
+                "md-chuck-norris-jokes",
+                "herokuapp",
+                "com"
+              ],
+              "path": [
+                "jokes",
+                "15"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,PUT,POST,DELETE"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Length",
+              "value": "224"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 19:52:02 GMT"
+            },
+            {
+              "key": "Etag",
+              "value": "W/\"e0-19hC5Lu0jFW/TpIyplFFZa8I4qA\""
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=px7v2Kk%2F9fW7E0x9%2BvJriukqeAzDKtsLR4Xet4jSEsc%3D\\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\\u0026ts=1777751522\"}],\"max_age\":3600}"
+            },
+            {
+              "key": "Reporting-Endpoints",
+              "value": "heroku-nel=\"https://nel.heroku.com/reports?s=px7v2Kk%2F9fW7E0x9%2BvJriukqeAzDKtsLR4Xet4jSEsc%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1777751522\""
+            },
+            {
+              "key": "Server",
+              "value": "Heroku"
+            },
+            {
+              "key": "Via",
+              "value": "1.1 heroku-router"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 15,\n    \"value\": \"Fear of spiders is called aracnaphobia. Fear of Chuck Norris is called logic.\",\n    \"category\": \"animal\",\n    \"author\": \"Michael DeSanty\",\n    \"created_at\": \"2026-04-14T16:11:33.703Z\",\n    \"updated_at\": \"2026-04-14T16:11:33.703Z\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Create joke",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "x-api-key",
+            "value": "your-key",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Jackson created this joke in Postman\",\n  \"category\": \"dev\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes",
+          "protocol": "https",
+          "host": [
+            "md-chuck-norris-jokes",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "jokes"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "x-api-key",
+                "value": "your-key",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"value\": \"Jackson created this joke in Postman\",\n  \"category\": \"dev\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes",
+              "protocol": "https",
+              "host": [
+                "md-chuck-norris-jokes",
+                "herokuapp",
+                "com"
+              ],
+              "path": [
+                "jokes"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,PUT,POST,DELETE"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Expose-Headers",
+              "value": "Location"
+            },
+            {
+              "key": "Content-Length",
+              "value": "40"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 20:02:42 GMT"
+            },
+            {
+              "key": "Etag",
+              "value": "W/\"28-/Cf84JJPklplT4tEmTjRmeaUugs\""
+            },
+            {
+              "key": "Location",
+              "value": "/jokes/133"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=l0lRkAwuaShfXG1MbynoQhlQFpUQNi1n6kz7Ud06cOo%3D\\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\\u0026ts=1777752162\"}],\"max_age\":3600}"
+            },
+            {
+              "key": "Reporting-Endpoints",
+              "value": "heroku-nel=\"https://nel.heroku.com/reports?s=l0lRkAwuaShfXG1MbynoQhlQFpUQNi1n6kz7Ud06cOo%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1777752162\""
+            },
+            {
+              "key": "Server",
+              "value": "Heroku"
+            },
+            {
+              "key": "Via",
+              "value": "1.1 heroku-router"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Joke created successfully.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Update joke",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Updated joke from Jackson in Postman\",\n  \"category\": \"dev\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/15",
+          "protocol": "https",
+          "host": [
+            "md-chuck-norris-jokes",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "jokes",
+            "15"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"value\": \"Updated joke from Jackson in Postman\",\n  \"category\": \"dev\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/15",
+              "protocol": "https",
+              "host": [
+                "md-chuck-norris-jokes",
+                "herokuapp",
+                "com"
+              ],
+              "path": [
+                "jokes",
+                "15"
+              ]
+            }
+          },
+          "status": "Forbidden",
+          "code": 403,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,PUT,POST,DELETE"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Length",
+              "value": "52"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 20:22:10 GMT"
+            },
+            {
+              "key": "Etag",
+              "value": "W/\"34-kamgnLidskpfOyDiQKjaskjq4r8\""
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=sklITErzg88DBMF4WZv%2B%2FaDMG%2F7tP1s0LlOtq5NXLXM%3D\\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\\u0026ts=1777753330\"}],\"max_age\":3600}"
+            },
+            {
+              "key": "Reporting-Endpoints",
+              "value": "heroku-nel=\"https://nel.heroku.com/reports?s=sklITErzg88DBMF4WZv%2B%2FaDMG%2F7tP1s0LlOtq5NXLXM%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1777753330\""
+            },
+            {
+              "key": "Server",
+              "value": "Heroku"
+            },
+            {
+              "key": "Via",
+              "value": "1.1 heroku-router"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"error\": \"You do not have access to that resource.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete joke",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"value\": \"Jackson created this joke in Postman\",\n  \"category\": \"dev\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/15",
+          "protocol": "https",
+          "host": [
+            "md-chuck-norris-jokes",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "jokes",
+            "15"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"value\": \"Jackson created this joke in Postman\",\n  \"category\": \"dev\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://md-chuck-norris-jokes.herokuapp.com/jokes/15",
+              "protocol": "https",
+              "host": [
+                "md-chuck-norris-jokes",
+                "herokuapp",
+                "com"
+              ],
+              "path": [
+                "jokes",
+                "15"
+              ]
+            }
+          },
+          "status": "Forbidden",
+          "code": 403,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,PUT,POST,DELETE"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Length",
+              "value": "52"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 20:25:03 GMT"
+            },
+            {
+              "key": "Etag",
+              "value": "W/\"34-kamgnLidskpfOyDiQKjaskjq4r8\""
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=BfItXOys3nrG1v7P9FabWyIxeO1avhXCtCUR3DtbWn8%3D\\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\\u0026ts=1777753503\"}],\"max_age\":3600}"
+            },
+            {
+              "key": "Reporting-Endpoints",
+              "value": "heroku-nel=\"https://nel.heroku.com/reports?s=BfItXOys3nrG1v7P9FabWyIxeO1avhXCtCUR3DtbWn8%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1777753503\""
+            },
+            {
+              "key": "Server",
+              "value": "Heroku"
+            },
+            {
+              "key": "Via",
+              "value": "1.1 heroku-router"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"error\": \"You do not have access to that resource.\"\n}"
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "apikey",
+    "apikey": [
+      {
+        "key": "value",
+        "value": "6d581f16-d68d-4c84-850a-c45d0a6de97a",
+        "type": "string"
+      },
+      {
+        "key": "key",
+        "value": "x-api-key",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}
