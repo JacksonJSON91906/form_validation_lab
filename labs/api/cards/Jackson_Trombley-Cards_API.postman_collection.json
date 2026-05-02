@@ -1,0 +1,515 @@
+{
+  "info": {
+    "_postman_id": "2162d458-5bba-4374-9712-635c7acf40fb",
+    "name": "Jackson_Trombley-Cards_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54383951",
+    "_collection_link": "https://go.postman.co/collection/54383951-2162d458-5bba-4374-9712-635c7acf40fb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Shuffle_Deck",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://deckofcardsapi.com/api/deck/new/shuffle/?deck_count=1",
+          "protocol": "https",
+          "host": [
+            "deckofcardsapi",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deck",
+            "new",
+            "shuffle",
+            ""
+          ],
+          "query": [
+            {
+              "key": "deck_count",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://deckofcardsapi.com/api/deck/new/shuffle/?deck_count=1",
+              "protocol": "https",
+              "host": [
+                "deckofcardsapi",
+                "com"
+              ],
+              "path": [
+                "api",
+                "deck",
+                "new",
+                "shuffle",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "deck_count",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 19:01:34 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "DENY"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Lf%2BwaBh11QUgmn4cAlbJcPXBzBxGeqCVUx4CIVyILeWs3COf5ey7ab2IdFe1Ukljh578johl2tLEkrQVMYg%2B6uxaAi22FOlZC27kMBdoHYp6%2F%2FqLAVf4alTzMbJ5clB3FoKeK%2B0%3D\"}]}"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9f59467bb87b1ffe-IAD"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"deck_id\": \"c23wp3nwruz8\",\n    \"remaining\": 52,\n    \"shuffled\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "Draw_Five",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://deckofcardsapi.com/api/deck/c23wp3nwruz8/draw/?count=5",
+          "protocol": "https",
+          "host": [
+            "deckofcardsapi",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deck",
+            "c23wp3nwruz8",
+            "draw",
+            ""
+          ],
+          "query": [
+            {
+              "key": "count",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://deckofcardsapi.com/api/deck/c23wp3nwruz8/draw/?count=5",
+              "protocol": "https",
+              "host": [
+                "deckofcardsapi",
+                "com"
+              ],
+              "path": [
+                "api",
+                "deck",
+                "c23wp3nwruz8",
+                "draw",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "count",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 19:07:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "DENY"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=A4yRQ1cs15Yw9D1jYW4%2Fm%2F5NF4%2FVEftuvw9OoexYV6kwxkmzrVcstKSOcWcD5vfxMtXWq155TGLf46EVemHAGWTDUnh1HRYE%2B2qfJFaYB%2FEoJlMESQ%2BXhnQM19qPmolcJph6ZnY%3D\"}]}"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9f594eb3bb38c98b-IAD"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"deck_id\": \"c23wp3nwruz8\",\n    \"cards\": [\n        {\n            \"code\": \"AH\",\n            \"image\": \"https://deckofcardsapi.com/static/img/AH.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/AH.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/AH.png\"\n            },\n            \"value\": \"ACE\",\n            \"suit\": \"HEARTS\"\n        },\n        {\n            \"code\": \"3C\",\n            \"image\": \"https://deckofcardsapi.com/static/img/3C.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/3C.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/3C.png\"\n            },\n            \"value\": \"3\",\n            \"suit\": \"CLUBS\"\n        },\n        {\n            \"code\": \"8H\",\n            \"image\": \"https://deckofcardsapi.com/static/img/8H.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/8H.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/8H.png\"\n            },\n            \"value\": \"8\",\n            \"suit\": \"HEARTS\"\n        },\n        {\n            \"code\": \"2H\",\n            \"image\": \"https://deckofcardsapi.com/static/img/2H.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/2H.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/2H.png\"\n            },\n            \"value\": \"2\",\n            \"suit\": \"HEARTS\"\n        },\n        {\n            \"code\": \"7S\",\n            \"image\": \"https://deckofcardsapi.com/static/img/7S.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/7S.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/7S.png\"\n            },\n            \"value\": \"7\",\n            \"suit\": \"SPADES\"\n        }\n    ],\n    \"remaining\": 47\n}"
+        }
+      ]
+    },
+    {
+      "name": "Reshuffle_deck",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://deckofcardsapi.com/api/deck/c23wp3nwruz8/shuffle/",
+          "protocol": "https",
+          "host": [
+            "deckofcardsapi",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deck",
+            "c23wp3nwruz8",
+            "shuffle",
+            ""
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://deckofcardsapi.com/api/deck/c23wp3nwruz8/shuffle/",
+              "protocol": "https",
+              "host": [
+                "deckofcardsapi",
+                "com"
+              ],
+              "path": [
+                "api",
+                "deck",
+                "c23wp3nwruz8",
+                "shuffle",
+                ""
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 19:09:35 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "DENY"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=yfwIEegMoz%2FxLHBLF5K3OHE2cuy4srGzrSlCmFfBI3B2fsJlTAUA3uq%2F5qQcGDSwWaSpbzuZ%2B802VMteZkYIvlbS3F2VduXOm9I0W4UM3X%2Fb%2FjD68ANitL3ccPuaZfr5VCvSvYU%3D\"}]}"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9f5952391a040678-IAD"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"deck_id\": \"c23wp3nwruz8\",\n    \"remaining\": 52,\n    \"shuffled\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "Draw_Four",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://deckofcardsapi.com/api/deck/c23wp3nwruz8/draw/?count=4",
+          "protocol": "https",
+          "host": [
+            "deckofcardsapi",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deck",
+            "c23wp3nwruz8",
+            "draw",
+            ""
+          ],
+          "query": [
+            {
+              "key": "count",
+              "value": "4"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://deckofcardsapi.com/api/deck/c23wp3nwruz8/draw/?count=4",
+              "protocol": "https",
+              "host": [
+                "deckofcardsapi",
+                "com"
+              ],
+              "path": [
+                "api",
+                "deck",
+                "c23wp3nwruz8",
+                "draw",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "count",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 02 May 2026 19:10:48 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "DENY"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=U37oYwHZVQgn4ISVDZLFV2kuCdCuh2L2CJyMYRO5tt1ZFCnOkfZ8HRvC9s5SZDgfgSDFqPA39s6EMnvaXAyv2pwgQXtXhflJKLQKp8biaZxvdB7oonsBresBrzWAzvKwYnlMtGU%3D\"}]}"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9f5954014926a629-IAD"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"deck_id\": \"c23wp3nwruz8\",\n    \"cards\": [\n        {\n            \"code\": \"2H\",\n            \"image\": \"https://deckofcardsapi.com/static/img/2H.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/2H.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/2H.png\"\n            },\n            \"value\": \"2\",\n            \"suit\": \"HEARTS\"\n        },\n        {\n            \"code\": \"5C\",\n            \"image\": \"https://deckofcardsapi.com/static/img/5C.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/5C.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/5C.png\"\n            },\n            \"value\": \"5\",\n            \"suit\": \"CLUBS\"\n        },\n        {\n            \"code\": \"JH\",\n            \"image\": \"https://deckofcardsapi.com/static/img/JH.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/JH.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/JH.png\"\n            },\n            \"value\": \"JACK\",\n            \"suit\": \"HEARTS\"\n        },\n        {\n            \"code\": \"4S\",\n            \"image\": \"https://deckofcardsapi.com/static/img/4S.png\",\n            \"images\": {\n                \"svg\": \"https://deckofcardsapi.com/static/img/4S.svg\",\n                \"png\": \"https://deckofcardsapi.com/static/img/4S.png\"\n            },\n            \"value\": \"4\",\n            \"suit\": \"SPADES\"\n        }\n    ],\n    \"remaining\": 48\n}"
+        }
+      ]
+    }
+  ]
+}
