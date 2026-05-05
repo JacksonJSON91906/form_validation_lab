@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chuck Jokes</title>
+  <link rel="icon" href="https://fav.farm/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Chuck Norris Jokes</h1>
+    </header>
+
+    <form id="joke-form" novalidate>
+      <h2>Add a Joke</h2>
+
+      <label for="joke-text">Joke Text</label>
+      <input type="text" id="joke-text" maxlength="150">
+      <p class="error" id="joke-error"></p>
+
+      <label for="category">Category</label>
+      <select id="category">
+        <option value="">Choose a category</option>
+        <option value="dev">dev</option>
+        <option value="sports">sports</option>
+        <option value="animal">animal</option>
+        <option value="career">career</option>
+      </select>
+      <p class="error" id="category-error"></p>
+
+      <button type="submit">Submit Joke</button>
+    </form>
+
+    <div id="jokes-grid"></div>
+  </div>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
